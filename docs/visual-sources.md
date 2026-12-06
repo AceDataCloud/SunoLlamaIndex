@@ -1,10 +1,10 @@
 # Visual evidence and limits
 
-2026-10-18. Account setup images are real, redacted screenshots from
+2026-10-18. Account setup image is real, redacted screenshot from
 [AceDataCloud/SunoDify fixed source](https://github.com/AceDataCloud/SunoDify/tree/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial):
 
 - API key image: https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/get-api-key-en.png
-- Create-key image: https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png
+
 
 They illustrate Ace account setup, not this package execution. No Dify UI is claimed for LlamaIndex.
 

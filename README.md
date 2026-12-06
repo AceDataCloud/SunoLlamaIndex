@@ -51,12 +51,8 @@ The package uses the published Ace SDK; it does not copy shared SDK or MCP code.
    `/suno/audios` and `/suno/tasks`. Create the key, return to the key list,
    then copy the token value.
 
-![Real Ace key creation page; dedicated key and optional restrictions](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
-These are real Ace console screenshots reused from the Suno Dify guide at the
-linked fixed source commit, retrieved 2026-10-18 (the create-key image retains the
-old example name `Dify tutorial`; enter `LlamaIndex Suno` instead); they show account setup, not
-LlamaIndex execution. Visible key values are redacted. Layout can change.
+This is a real Ace console screenshot reused from the Suno Dify guide at the
+linked fixed source commit, retrieved 2026-10-18 . Name the key `LlamaIndex Suno`. Visible key values are redacted. Layout can change.
 
 Use the raw application token, without `Bearer `, quote characters or spaces.
 A `platform-...` account-management token cannot replace it. Never paste a key

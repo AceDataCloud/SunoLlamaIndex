@@ -35,10 +35,7 @@ python -m pip install "llama-index-tools-suno-acedatacloud==0.1.0"
 4. 创建时按需配置有效期、用量限制和 **Allowed APIs**；开启接口限制时，同时允许
    `/suno/audios` 和 `/suno/tasks`。创建后回 Key 列表复制。
 
-![真实控制台截图：创建独立 Key 和权限限制](https://raw.githubusercontent.com/AceDataCloud/SunoDify/8d3d03570e73324220f111f7fe343da0792a8071/_assets/tutorial/create-api-key-en.png)
-
 图片复用 SunoDify 固定提交的真实控制台截图，2026-10-18 获取；展示账户设置，不是本集成跑通记录。
-创建 Key 原图保留旧示例名 `Dify tutorial`，本集成请填 `LlamaIndex Suno`；不是平台配置字段。
 密钥已遮挡，布局可能变化。只复制 Token 本体，不加 `Bearer `、引号或截图中的遮挡字符。
 `platform-...` 管理令牌不能代替服务调用 Key，不能把密钥放进 prompt、日志或提交代码。
 
