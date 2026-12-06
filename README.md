@@ -68,6 +68,10 @@ Set `ACEDATACLOUD_API_TOKEN` in your environment; `SunoToolSpec()` reads it.
 Alternatively pass `api_token=your_secret_from_a_credential_store` in application
 code. The token is never an argument in the agent-visible tool schema.
 
+```bash
+export ACEDATACLOUD_API_TOKEN="YOUR_APPLICATION_API_KEY"
+```
+
 ```python
 from llama_index.tools.suno_acedatacloud import SunoToolSpec
 
