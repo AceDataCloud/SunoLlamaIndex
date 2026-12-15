@@ -12,6 +12,8 @@ Ace-provided Suno integration, not an official Suno or LlamaIndex product.
 - Synchronous and asynchronous native `FunctionTool` calls share the same schema.
 - A model must be chosen explicitly. No fallback or automatic generation retries.
 
+To generate a song with V6.1, set `model` to `chirp-v6.1`. Choose `chirp-v6.1-wild` for more variation in style and instrumentation.
+
 ## 1. Install this integration
 
 Python 3.10–3.12 are tested. The standard distribution name is
@@ -104,7 +106,7 @@ async def main():
         submission = (
             await generate.acall(
                 prompt="A gentle instrumental piano melody for a sunrise.",
-                model="YOUR_AVAILABLE_SUNO_MODEL",
+                model="chirp-v6.1",
                 instrumental=True,
             )
         ).raw_output

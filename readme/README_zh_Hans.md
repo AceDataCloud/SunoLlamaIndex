@@ -7,6 +7,8 @@
 `suno_generate_music`（提交一次）、`suno_get_task`（查询同一任务）。无需配置 MCP 服务地址。
 同步与异步均支持；模型必须由用户明确选择，没有替代模型和自动重试。
 
+生成歌曲时可显式设置 `model` 为 `chirp-v6.1`，或选择 `chirp-v6.1-wild` 探索更多曲风与配器变化。
+
 ## 1. 安装正确的包
 
 标准发行名：`llama-index-tools-suno-acedatacloud`，Python 3.10+。
@@ -57,13 +59,13 @@ print([tool.metadata.name for tool in tools])
 ## 4. 首次生成与同 ID 查询
 
 英文 README 提供完整异步代码。生成调用会消耗额度：先核当日价格和权限，获得所需费用授权；
-明确填 `model="YOUR_AVAILABLE_SUNO_MODEL"` 后再执行，不能照抄模型占位符当真实模型。
+明确填 `model="chirp-v6.1"` 后再执行，不能照抄模型占位符当真实模型。
 
 ```python
 submission = (
     await tools[0].acall(
         prompt="A gentle instrumental piano melody for a sunrise.",
-        model="YOUR_AVAILABLE_SUNO_MODEL",
+        model="chirp-v6.1",
         instrumental=True,
     )
 ).raw_output
